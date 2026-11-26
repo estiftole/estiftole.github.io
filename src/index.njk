@@ -19,8 +19,6 @@ layout: home.njk
                 <div class="post-info">
                     {% if post.data.description %}
                         <p class="zero-margin post-desc mute">{{ post.data.description }}</p>
-                    {% else %}
-                        <p class="zero-margin post-desc mute">{{ post.data.title }}</p>
                     {% endif %}
                     <div class="card-cta">
                         <p class="zero-margin post-link"><a href="{{ post.url | url }}" class="casual-btn upper-text">// Read More</a></p>
