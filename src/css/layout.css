@@ -18,10 +18,11 @@ th {
 .mainpost-header {
     display: flex;
     flex-direction: column;
-    /*gap: 4px;*/
+    align-items: center;
     padding-top: 20vh;
     padding-bottom: var(--special-padding);
     width: var(--display-width);
+    text-align: center;
 }
 
 .upper-text {
@@ -30,6 +31,7 @@ th {
 
 .mainpost-header > h1 {
     font-weight: 500;
+    padding-bottom: 20px;
 }
 
 .post-meta {
@@ -108,7 +110,7 @@ html {
 
 .toc-link::before {
   counter-increment: toc-count;
-  content: counter(toc-count, decimal-leading-zero) " /";
+  content: counter(toc-count, decimal-leading-zero) " //";
   white-space: nowrap;
 }
 

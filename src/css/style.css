@@ -25,7 +25,7 @@
   --max-width: 720px;
   --font-family: system-ui, -apple-system, sans-serif;
   --border-width: 1px;
-  --special-padding: 30px;
+  --special-padding: 50px;
   --display-width: 85%;
 
   --scrollbar-thumb: rgba(0, 0, 0, 0.2);
@@ -49,7 +49,8 @@
 
   --scrollbar-thumb: rgba(255, 255, 255, 0.2);
   --scrollbar-track: transparent;
-  .geist-regular { font-weight: 400; }
+  .geist-regular { font-weight: 300; }
+  .post-desc {font-weight: 300}
 }
 
 html {
@@ -64,7 +65,7 @@ html {
 .geist-regular {
   font-family: "Geist";
   font-optical-sizing: auto;
-  font-weight: 500;
+  font-weight: 400;
   font-style: normal;
 }
 
@@ -206,7 +207,8 @@ body, nav, post-sidebar {
 
 .btn:hover {
   white-space: nowrap;
-  text-decoration: underline;
+  font-style: italic;
+  color: var(--text-color-intense);
 }
 
 .perma-highlight {
@@ -224,7 +226,7 @@ body, nav, post-sidebar {
 }
 
 .casual-btn:hover {
-    text-decoration: underline;
+    color: var(--text-color-intense);
 }
 
 .card-cta {
@@ -301,6 +303,7 @@ button {
   flex-direction: column;
   font-weight: 400;
   gap: 10px;
+  /*justify-content: space-between;*/
   height: 100%;
 }
 
@@ -431,7 +434,7 @@ img, video {
     height: 100%;
   width: 100%;
   object-fit: cover;
-  border: 2px solid var(--border-color);
+  border: 1px solid var(--border-color);
 }
 
 .post-asset {
