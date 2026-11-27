@@ -520,6 +520,10 @@ img, video {
     .home-bio {
         gap: 10px
     }
+
+    .hide-on-phone {
+        display: none;
+    }
 }
 
 .katex-display,
