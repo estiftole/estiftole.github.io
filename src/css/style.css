@@ -49,8 +49,6 @@
 
   --scrollbar-thumb: rgba(255, 255, 255, 0.2);
   --scrollbar-track: transparent;
-  .geist-regular { font-weight: 300; }
-  .post-desc {font-weight: 300}
 }
 
 html {
